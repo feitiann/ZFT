@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>詹飞天 | Feitian Zhan</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="nav">
+    <a href="#about" data-lang="zh">关于我</a>
+    <a href="#about" data-lang="en" style="display:none;">About</a>
+    <a href="#projects" data-lang="zh">项目</a>
+    <a href="#projects" data-lang="en" style="display:none;">Projects</a>
+    <a href="#resume" data-lang="zh">简历</a>
+    <a href="#resume" data-lang="en" style="display:none;">Resume</a>
+    <a href="#contact" data-lang="zh">联系</a>
+    <a href="#contact" data-lang="en" style="display:none;">Contact</a>
+    <button id="langToggle">EN | 中文</button>
+  </nav>
+
+  <!-- 首页 -->
+  <section id="home" class="hero">
+    <div class="container" data-aos="fade-up">
+      <div class="hero-logo">
+        <img src="assets/rwth.jpg" alt="RWTH Aachen Logo">
+      </div>
+      <div class="hero-text">
+        <h1>你好，我是 <span class="highlight">詹飞天</span></h1>
+        <p data-lang="zh">亚琛工业大学 (RWTH Aachen) 电气工程与信息技术专业学生 · 无人机与汽车电子爱好者</p>
+        <p data-lang="en" style="display:none;">Electrical Engineering & Information Technology student at RWTH Aachen · Drone & Automotive Enthusiast</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我 -->
+  <section id="about" class="section about-section">
+    <div class="container" data-aos="fade-right">
+      <h2 data-lang="zh">关于我</h2>
+      <h2 data-lang="en" style="display:none;">About Me</h2>
+      <p data-lang="zh">我叫詹飞天，2005 年出生于 Brandenburg an der Havel，目前就读于 <strong>亚琛工业大学 (RWTH Aachen) 电气工程与信息技术</strong>。我对无人机、氢能源车和汽车电子充满兴趣，曾在中国和德国完成多次实习。</p>
+      <p data-lang="en" style="display:none;">My name is Feitian Zhan, born in 2005 in Brandenburg an der Havel. I am currently studying <strong>Electrical Engineering and Information Technology at RWTH Aachen</strong>. I’m passionate about drones, hydrogen vehicles, and automotive electronics, with internship experience in China and Germany.</p>
+    </div>
+  </section>
+
+  <!-- 项目 -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 data-lang="zh">项目</h2>
+      <h2 data-lang="en" style="display:none;">Projects</h2>
+      <div class="cards">
+        <article class="card" data-aos="fade-up">
+          <h3 data-lang="zh">氢能源车数据传输 Dashboard 设计</h3>
+          <h3 data-lang="en" style="display:none;">Hydrogen Vehicle Data Transmission Dashboard</h3>
+          <p data-lang="zh">使用 Python/Matlab 可视化氢燃料车实时数据，包含数据采集、通信协议与前端展示。</p>
+          <p data-lang="en" style="display:none;">Visualized real-time hydrogen vehicle data with Python/Matlab, including data acquisition, communication protocols, and front-end dashboard.</p>
+        </article>
+        <article class="card" data-aos="fade-up" data-aos-delay="200">
+          <h3 data-lang="zh">自制无人机及维护维修</h3>
+          <h3 data-lang="en" style="display:none;">DIY Drone Construction and Maintenance</h3>
+          <p data-lang="zh">自行搭建 FPV 无人机，调试飞控与传感器，定期维护和升级部件。</p>
+          <p data-lang="en" style="display:none;">Built FPV drones, tuned flight controllers and sensors, performed regular maintenance and upgrades.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 简历 -->
+  <section id="resume" class="section resume-section">
+    <div class="container" data-aos="fade-left">
+      <h2 data-lang="zh">简历</h2>
+      <h2 data-lang="en" style="display:none;">Resume</h2>
+      <h3 data-lang="zh">教育背景</h3>
+      <h3 data-lang="en" style="display:none;">Education</h3>
+      <ul>
+        <li data-lang="zh">2019–2022 Huz Deutsche Schule Shenyang（班长，MSA，成绩 2.3）</li>
+        <li data-lang="en" style="display:none;">2019–2022 Huz Deutsche Schule Shenyang (Class President, MSA 2.3)</li>
+        <li data-lang="zh">2022–2024 Hübschmann Zhan International School Shenyang（A-Level）</li>
+        <li data-lang="en" style="display:none;">2022–2024 Hübschmann Zhan International School Shenyang (A-Level)</li>
+        <li data-lang="zh">2024–2025 Technische Hochschule Ingolstadt (Maschinenbau B.Eng.)</li>
+        <li data-lang="en" style="display:none;">2024–2025 Technische Hochschule Ingolstadt (Mechanical Engineering B.Eng.)</li>
+        <li data-lang="zh">2025–至今 RWTH Aachen — Elektrotechnik und Informationstechnik</li>
+        <li data-lang="en" style="display:none;">2025–present RWTH Aachen — Electrical Engineering and Information Technology</li>
+      </ul>
+
+      <h3 data-lang="zh">实习经历</h3>
+      <h3 data-lang="en" style="display:none;">Internships</h3>
+      <ul>
+        <li data-lang="zh">2022年4月：GG Cables and Wires (Shenyang) Co., Ltd. — CNC 机床部门</li>
+        <li data-lang="en" style="display:none;">Apr 2022: GG Cables and Wires (Shenyang) Co., Ltd. — CNC Machine Tools Department</li>
+        <li data-lang="zh">2023年6–7月：Scheuchl Equipment Technology (Shenyang) Co., Ltd. — 生产部门</li>
+        <li data-lang="en" style="display:none;">Jun–Jul 2023: Scheuchl Equipment Technology (Shenyang) Co., Ltd. — Production Department</li>
+      </ul>
+
+      <h3 data-lang="zh">语言能力</h3>
+      <h3 data-lang="en" style="display:none;">Languages</h3>
+      <ul>
+        <li data-lang="zh">中文（母语）</li>
+        <li data-lang="en" style="display:none;">Chinese (Native)</li>
+        <li data-lang="zh">德语（流利）</li>
+        <li data-lang="en" style="display:none;">German (Fluent)</li>
+        <li data-lang="zh">英语（流利）</li>
+        <li data-lang="en" style="display:none;">English (Fluent)</li>
+      </ul>
+
+      <h3 data-lang="zh">兴趣爱好</h3>
+      <h3 data-lang="en" style="display:none;">Hobbies</h3>
+      <ul>
+        <li data-lang="zh">无人机飞行与摄影</li>
+        <li data-lang="en" style="display:none;">Drone Flying & Photography</li>
+        <li data-lang="zh">击剑（曾获中国大赛奖项）</li>
+        <li data-lang="en" style="display:none;">Fencing (awards in China competitions)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="section contact-section">
+    <div class="container" data-aos="fade-up">
+      <h2 data-lang="zh">联系我</h2>
+      <h2 data-lang="en" style="display:none;">Contact Me</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:Feitian_zhan@vip.163.com">Feitian_zhan@vip.163.com</a></li>
+        <li data-lang="zh">电话：+49 15158369691</li>
+        <li data-lang="en" style="display:none;">Phone: +49 15158369691</li>
+        <li>LinkedIn: <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/feitian-zhan-38670935a">Feitian Zhan</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
